@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mangesh G Wakudkar | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+<style>
+body { font-family: 'Roboto', sans-serif; margin:0; background:#f0f4f8; color:#333; }
+header { background: linear-gradient(90deg,#1f2933,#3b82f6); color:white; text-align:center; padding:80px 20px 50px;}
+header h1 { margin:0; font-size:3em; }
+header p { margin-top:10px; font-size:1.3em; }
+section { max-width:900px; margin:50px auto; background:white; padding:40px; border-radius:12px; box-shadow:0 6px 12px rgba(0,0,0,0.05); opacity:0; transform:translateY(50px); transition: all 0.8s ease-out;}
+section.visible { opacity:1; transform:translateY(0);}
+h2 { color:#1f2933; font-size:1.8em; margin-bottom:20px; display:flex; align-items:center; gap:10px;}
+ul { line-height:1.8; }
+.contact-info { display:flex; justify-content:center; gap:30px; margin-top:15px; }
+.contact-info a { text-decoration:none; color:#1f2933; font-weight:bold; display:flex; align-items:center; gap:8px; transition: color 0.3s;}
+.contact-info a:hover { color:#3b82f6; }
+footer { text-align:center; padding:20px; background:#1f2933; color:white; margin-top:40px;}
+.section-icon { color:#3b82f6;}
+@media(max-width:600px){ .contact-info { flex-direction:column; gap:10px;} h2 { font-size:1.5em; } }
+</style>
+</head>
+<body>
+
+<header>
+<h1>Mangesh G Wakudkar</h1>
+<p>B.Tech Student | AI & Data Science</p>
+</header>
+
+<section>
+<h2><i class="fas fa-user section-icon"></i> About Me</h2>
+<p>Hello! My name is <strong>Mangesh G Wakudkar</strong>. I am a B.Tech student currently studying <strong>AI & Data Science</strong>. I enjoy building smart systems using data & automation.</p>
+</section>
+
+<section>
+<h2><i class="fas fa-graduation-cap section-icon"></i> Education</h2>
+<ul>
+<li>B.Tech – Artificial Intelligence & Data Science</li>
+<li>Currently in VI Semester</li>
+<li>Maharashtra Institute of Technology, College of Engineering, Chh. Sambhaji Nagar</li>
+</ul>
+</section>
+
+<section>
+<h2><i class="fas fa-laptop-code section-icon"></i> Technical Interests</h2>
+<ul>
+<li>Full Stack Development</li>
+<li>Python for Data Science</li>
+<li>AI & Machine Learning</li>
+<li>Frontend Development (HTML, CSS, JS)</li>
+<li>IoT & Smart Agriculture</li>
+<li>GIS and Spatial Technologies</li>
+<li>Drone Navigation & Autonomous Systems</li>
+</ul>
+</section>
+
+<section>
+<h2><i class="fas fa-project-diagram section-icon"></i> Projects & Learning</h2>
+<ul>
+<li>Smart Farmer Query Support System</li>
+<li>Exploring NVIDIA Isaac Sim and Omniverse</li>
+<li>Fake News Detection Project</li>
+<li>Smart Irrigation & IoT-based Agriculture</li>
+<li>Academic Projects & Hackathons</li>
+</ul>
+</section>
+
+<section>
+<h2><i class="fas fa-certificate section-icon"></i> Certifications</h2>
+<ul>
+<li>Python for Data Science Certificate – NPTEL</li>
+<li>Python – ABC Training Academy</li>
+<li>AI & Machine Learning Certification – ABC Training Academy</li>
+<li>Full Stack Web Development – COGNIFYZ</li>
+<li>Frontend Development – SPARK IIT</li>
+</ul>
+</section>
+
+<section>
+<h2><i class="fas fa-envelope-open-text section-icon"></i> Contact Me</h2>
+<div class="contact-info">
+<a href="mailto:mangesh1234w123@gmail.com"><i class="fas fa-envelope"></i>Email</a>
+<a href="tel:+917820841368"><i class="fas fa-phone"></i>Phone</a>
+<a href="https://www.linkedin.com/in/mangesh-wakudkar-01874328b" target="_blank"><i class="fab fa-linkedin"></i>LinkedIn</a>
+<a href="https://github.com/mangesh1234w123-wq" target="_blank"><i class="fab fa-github"></i>GitHub</a>
+</div>
+</section>
+
+<footer>© 2026 Mangesh G Wakudkar | Portfolio Website</footer>
+
+<script>
+const sections = document.querySelectorAll('section');
+const observer = new IntersectionObserver(entries => {
+entries.forEach(entry => { if(entry.isIntersecting){ entry.target.classList.add('visible'); } });
+},{threshold:0.2});
+sections.forEach(section => observer.observe(section));
+</script>
+
+</body>
+</html>
